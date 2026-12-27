@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Regression tests for encoded images, cash-flow calculations and table layouts,
+  bounded sampling, legacy array formats and numerical overflow.
 - Current documentation index, architecture and development guides, and an installed
   environment checker covering dependencies, version agreement, and core recipes.
 - Historical root plans, retired scripts, and unverified examples moved to labeled
