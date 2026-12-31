@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- README instructions for cloning and checking the optional `generators` and
+  `library` submodules, including a generators-only checkout.
 - Current documentation index, architecture and development guides, and an installed
   environment checker covering dependencies, version agreement, and core recipes.
 - Historical root plans, retired scripts, and unverified examples moved to labeled

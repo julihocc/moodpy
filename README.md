@@ -94,6 +94,30 @@ The new bank API supports numerical and short-answer Cloze fields emitted by NM(
 and STxt(). Other question types, connected tools, automated Moodle uploads, and
 quiz-activity configuration are outside this milestone.
 
+## Optional submodules
+
+A regular clone leaves `generators/` and `library/` empty. They are separate
+repositories so you can use and test the core package without downloading the
+notebooks or legacy references. MoodPy pins a specific commit of each.
+
+To get both, initialize the submodules when you clone MoodPy.
+
+```bash
+git clone --recurse-submodules https://github.com/julihocc/moodpy.git
+```
+
+In an existing checkout, run these commands from the repository root.
+
+```bash
+git submodule update --init -- generators library
+git submodule status
+```
+
+If you only need the [generator package](generators/README.md), use
+`git submodule update --init -- generators` instead. In the status output,
+a leading space means the checkout matches the recorded commit, `-` means
+the submodule is uninitialized, and `+` means a different commit is checked out.
+
 ## Repository and verification
 
 | Location | Contents |
